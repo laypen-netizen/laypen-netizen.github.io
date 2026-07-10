@@ -1,8 +1,12 @@
-# vinext-starter
+# IoT 设备 App 广告变现从 0 到 1
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+《IoT 设备 App 广告变现从 0 到 1》的官方网站。网站基于电子书内容整理，包含
+30 天执行路线、核心章节、实战工具、适读人群和作者介绍。
+
+在线访问：[https://laypen-netizen.github.io](https://laypen-netizen.github.io)
+
+项目同时保留 [vinext](https://github.com/cloudflare/vinext) 构建用于 Sites，
+并通过 Next.js 静态导出与 GitHub Actions 发布到 GitHub Pages。
 
 ## Prerequisites
 
@@ -14,6 +18,7 @@ Drizzle support.
 npm install
 npm run dev
 npm run build
+npm run build:pages
 ```
 
 This starter does not use `wrangler.jsonc`.
@@ -89,7 +94,8 @@ actions tied to the current ChatGPT user. Leave public content anonymous.
 
 - `npm run dev`: start local development
 - `npm run build`: verify the vinext build output
-- `npm test`: build the starter and verify its rendered loading skeleton
+- `npm run build:pages`: export the static GitHub Pages site to `out/`
+- `npm test`: build and verify the rendered book site
 - `npm run db:generate`: generate Drizzle migrations after schema changes
 
 ## Learn More
